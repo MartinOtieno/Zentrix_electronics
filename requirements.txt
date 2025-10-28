@@ -1,0 +1,5 @@
+Pages
+Home, About, Category, Product Details, Cart, Checkout, Megamenu1(Featured, New Arrivals, Sale, Categories), Megamenu2, contact
+
+header 1: logo, search button, account icon (My profile, My Orders, My Wishlist, Settings, Sign In, Register buttons), favoriete icon, cart icon.
+header2: navigation links
